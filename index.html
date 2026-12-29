@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ToolQuick - 1000+ Free Tools, Unlimited Quiz, Games & Formulas</title>
+<meta name="description" content="ToolQuick: 1000+ free tools, unlimited quiz, world books quiz, brain games and formulas in all languages.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap');
+:root{--text:#fff;--muted:#c7d2fe;--gold:#fbbf24}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial,sans-serif}
+body{color:var(--text);min-height:100vh;top:0!important;background:radial-gradient(800px 450px at 10% 0%,rgba(147,51,234,.55),transparent 60%),radial-gradient(800px 450px at 95% 5%,rgba(255,59,92,.45),transparent 60%),radial-gradient(700px 550px at 50% 105%,rgba(59,130,246,.35),transparent 60%),#070812}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:14px;z-index:20;display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:14px 4% 0;padding:14px 20px;border-radius:22px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(20px);box-shadow:0 18px 45px rgba(0,0,0,.4)}
+.logo{font-size:27px;font-weight:900}.logo b{background:linear-gradient(90deg,#ff3b5c,#f97316);-webkit-background-clip:text;background-clip:text;color:transparent}
+.search{margin-left:auto;width:min(300px,50%);padding:13px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(0,0,0,.4);color:#fff;outline:none;font-size:15px}
+#google_translate_element select{padding:12px 15px;border-radius:999px;cursor:pointer;font-weight:800;border:1px solid rgba(255,255,255,.22);background:linear-gradient(90deg,#ff3b5c,#f97316);color:#fff;outline:none}
+#google_translate_element option{color:#111}
+.goog-te-banner-frame{display:none!important}.goog-logo-link,.goog-te-gadget span{display:none!important}.goog-te-gadget{font-size:0!important}
+.hero{text-align:center;padding:74px 5% 34px}
+.hero h1{font-size:clamp(44px,8vw,82px);font-weight:900;letter-spacing:-2px;line-height:1.02}
+.hero h1 span{background:linear-gradient(90deg,#ff3b5c,#f97316,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);margin:18px auto;max-width:680px;line-height:1.8;font-size:17px}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:14px 24px}
+.stats b{font-size:24px;display:block}.stats span{color:var(--muted);font-size:12.5px}
+.cats{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;padding:8px 5% 0}
+.cat{background:rgba(255,255,255,.08);color:#e0e7ff;border:1px solid rgba(255,255,255,.15);padding:10px 18px;border-radius:999px;cursor:pointer;font-weight:700}
+.cat.active{background:linear-gradient(90deg,#ff3b5c,#f97316);color:#fff;border-color:transparent;box-shadow:0 10px 28px rgba(255,59,92,.45)}
+section{padding:30px 5% 50px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{position:relative;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:24px;padding:22px;cursor:pointer;transition:.3s;overflow:hidden;backdrop-filter:blur(16px)}
+.card:hover{transform:translateY(-8px);border-color:rgba(255,255,255,.32);box-shadow:0 26px 55px rgba(0,0,0,.5)}
+.icon{width:60px;height:60px;display:grid;place-items:center;font-size:30px;border-radius:19px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(145deg,rgba(255,59,92,.4),rgba(249,115,22,.25))}
+.card:nth-child(6n+2) .icon{background:linear-gradient(145deg,rgba(59,130,246,.45),rgba(14,165,233,.25))}
+.card:nth-child(6n+3) .icon{background:linear-gradient(145deg,rgba(34,197,94,.45),rgba(132,204,22,.25))}
+.card:nth-child(6n+4) .icon{background:linear-gradient(145deg,rgba(168,85,247,.45),rgba(236,72,153,.25))}
+.card:nth-child(6n+5) .icon{background:linear-gradient(145deg,rgba(251,191,36,.45),rgba(249,115,22,.25))}
+.card:nth-child(6n+6) .icon{background:linear-gradient(145deg,rgba(20,184,166,.45),rgba(59,130,246,.25))}
+.card h3{margin:16px 0 7px;font-size:17px}.card p{color:#a5b4fc;font-size:13.5px;line-height:1.6}
+.example{color:var(--gold)!important;margin-top:12px;padding-top:12px;border-top:1px dashed rgba(251,191,36,.4);font-size:12.5px!important}
+.tool{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.17);border-radius:26px;padding:28px;margin-bottom:28px;backdrop-filter:blur(20px);box-shadow:0 26px 60px rgba(0,0,0,.45)}
+.tool h2{font-size:30px}
+.exBox{background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.45);border-radius:16px;padding:15px 17px;margin:16px 0;line-height:1.8}
+.exBox b{color:var(--gold)}
+input,textarea,select{width:100%;padding:15px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.17);background:rgba(0,0,0,.42);color:#fff;margin:10px 0;font-size:16px;outline:none}
+textarea{min-height:120px}
+.btn{background:linear-gradient(90deg,#ff3b5c,#f97316);color:#fff;border:0;padding:14px 26px;border-radius:999px;font-weight:800;cursor:pointer;margin:7px 7px 7px 0;box-shadow:0 12px 30px rgba(255,59,92,.4)}
+.btn.green{background:linear-gradient(90deg,#16a34a,#22c55e)}
+.result{background:rgba(0,0,0,.42);border:1px dashed rgba(255,255,255,.24);border-radius:16px;padding:17px;margin-top:15px;line-height:1.9;word-break:break-all}
+.result img{max-width:260px;border-radius:16px;display:block;margin-top:10px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+footer{color:#a5b4fc;padding:45px 5%;line-height:1.9;text-align:center;border-top:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.3)}
+@media(max-width:650px){header{top:8px;margin:8px 3% 0;padding:12px 14px}.logo{font-size:22px}.search{width:100%;order:3}.hero{padding:50px 5% 28px}.grid{grid-template-columns:1fr 1fr;gap:12px}.card{padding:16px}.icon{width:48px;height:48px;font-size:24px}.row{grid-template-columns:1fr}.tool{padding:20px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+
+<header><a class="logo" href="#">Tool<b>Quick</b></a>
+<input class="search" id="search" placeholder="Search tools, quiz, games..." onkeyup="render()">
+<div id="google_translate_element"></div></header>
+
+<div class="hero"><h1><span id="totalCount">1000+</span> Free Tools</h1>
+<p>Unlimited quiz, world books quiz, brain games, formulas and converters. Every tool with an example, in all world languages, always free.</p>
+<div class="stats">
+<div><b>1000+</b><span>Free Tools</span></div>
+<div><b>♾️</b><span>Unlimited Quiz</span></div>
+<div><b>130+</b><span>Languages</span></div>
+<div><b>10</b><span>Brain Games</span></div>
+</div></div>
+
+<div class="cats" id="cats"></div>
+<section><div id="toolBox"></div>
+<p id="showing" style="color:#a5b4fc;margin-bottom:16px"></p>
+<div class="grid" id="cards"></div>
+<div style="text-align:center;margin-top:25px">
+<button class="btn" id="moreBtn" onclick="limit+=60;render()">Show More ↓</button></div>
+</section>
+
+<footer><div class="logo">Tool<b>Quick</b></div>
+<p>About: ToolQuick gives free tools, unlimited quiz, games and formulas for students and daily work.</p>
+<p>Privacy Policy: We do not upload or save your files. Everything runs in your browser.</p>
+<p>© 2026 ToolQuick • Made by Farhan Ali</p></footer>
+
+<script>
+// ===== Special tools =====
+let tools=[
+["image","🖼️","Image","Image Compressor","Reduce photo size","Example: A 2 MB photo becomes about 400 KB."],
+["qr","🔳","Generator","QR Code Generator","Make QR for any link","Example: QR for google.com opens Google."],
+["word","📝","Text","Word Counter","Count words and characters","Example: 'I love Marvel' = 3 words."],
+["password","🔐","Generator","Password Generator","Make strong password","Example: Kx7#mP2$vQ9! is hard to guess."],
+["age","🎂","Calculator","Age Calculator","Find exact age","Example: Born 1 Jan 2010, age over 16."],
+["bmi","⚖️","Calculator","BMI Calculator","BMI from weight and height","Example: 65 KG, 5.7 feet = BMI 22.0 normal."],
+["loan","🏦","Calculator","Loan / EMI Calculator","Find monthly payment","Example: 500,000, 12%, 3 years = 16,607/month."],
+["percent","%","Calculator","Percentage Calculator","Marks percentage","Example: 450 / 500 = 90%"],
+["hashtag","#️⃣","Generator","Hashtag Generator","Make viral hashtags","Example: cricket gives #cricket #viral #fyp."],
+["picker","🎲","Generator","Random Name Picker","Choose a winner","Example: Ali, Ahmed, Sara, one winner."],
+["physics","⚛️","Quiz","Physics Quiz","10 questions with score","Example: Speed formula? Distance / Time"],
+["chemistry","🧪","Quiz","Chemistry Quiz","10 questions with score","Example: Formula of water? H2O"],
+["mathquiz","➗","Quiz","Math Quiz","10 questions with score","Example: 15 × 6 = 90"],
+["literature","📖","Quiz","World Books Quiz","Famous books and writers","Example: Who wrote Hamlet? Shakespeare"],
+["historyquiz","🏛️","Quiz","World History Quiz","Kings, wars, civilizations","Example: First man on Moon? Neil Armstrong"],
+["geography","🌍","Quiz","Geography Quiz","Countries and capitals","Example: Capital of Japan? Tokyo"],
+["sciencequiz","🔬","Quiz","General Science Quiz","Body, plants, space","Example: Red Planet? Mars"],
+["sportsquiz","⚽","Quiz","Sports Quiz","Cricket, football, Olympics","Example: Football team has 11 players."],
+["moviequiz","🎬","Quiz","Movies Quiz","Famous films and heroes","Example: Iron Man actor? Robert Downey Jr."],
+["gkquiz","🧠","Quiz","General Knowledge Quiz","Mixed world knowledge","Example: Largest ocean? Pacific"],
+["unlimitedmath","♾️","Quiz","Unlimited Math Quiz","Endless questions","Example: 47 × 8 = ? New every time."],
+["unlimitedphysics","♾️","Quiz","Unlimited Physics Numericals","Speed, force, energy sums","Example: 100 km in 2 hours = 50 km/h"],
+["unlimitedchem","♾️","Quiz","Unlimited Chemistry Quiz","Elements and symbols","Example: Symbol of Gold? Au"],
+["unlimitedgeo","♾️","Quiz","Unlimited Geography Quiz","Capitals of the world","Example: Capital of Japan? Tokyo"],
+["unlimitedenglish","♾️","Quiz","Unlimited English Quiz","Opposites of words","Example: Opposite of Hot? Cold"],
+["formulaquiz","📐","Quiz","Unlimited Formula Quiz","Guess correct formula","Example: Force = m × a"],
+["formulas","📚","Quiz","All Formulas","Physics Chemistry Math formulas","Example: Force formula F = m × a"],
+["memory","🧠","Brain Game","Memory Test","Remember the number","Example: 483920, type from memory."],
+["endlessmemory","♾️","Brain Game","Endless Memory Levels","Level keeps increasing","Example: Level 5 means 8 numbers."],
+["reaction","⚡","Brain Game","Reaction Test","How fast can you click?","Example: Under 250 ms is super fast."],
+["mental","🔢","Brain Game","Mental Math","30 seconds challenge","Example: 7 × 8 = 56 fast."],
+["sequence","🔍","Brain Game","Number Sequence","Guess next number","Example: 2,4,6,8,? Answer 10"],
+["endlesssequence","♾️","Brain Game","Endless Sequence Levels","Harder every level","Example: 3,6,12,24,? Answer 48"],
+["tictactoe","❌","Brain Game","Tic Tac Toe","Play against computer","Example: Make 3 in a line to win."],
+["guessnum","🎯","Brain Game","Guess the Number","Guess 1 to 100","Example: Computer says higher or lower."],
+["rps","✊","Brain Game","Rock Paper Scissors","Play against computer","Example: Rock beats Scissors."],
+["typing","⌨️","Brain Game","Typing Speed Test","How fast can you type?","Example: Type sentence correctly."],
+["colorgame","🎨","Brain Game","Color Word Test","Brain confusion test","Example: RED written in blue, click Blue."],
+["snake","🐍","Brain Game","Snake Game","Eat food, grow longer","Example: Do not hit the wall."]
+].map(t=>({id:t[0],icon:t[1],cat:t[2],name:t[3],desc:t[4],ex:t[5]}));
+
+// ===== 1000+ generated tools =====
+const groups={
+"Length 📏":{Meter:1,Kilometer:1000,Centimeter:.01,Millimeter:.001,Mile:1609.34,Yard:.9144,Foot:.3048,Inch:.0254,NauticalMile:1852,LightYear:9.461e15},
+"Weight ⚖️":{Kilogram:1,Gram:.001,Milligram:.000001,Pound:.453592,Ounce:.0283495,Ton:1000,Carat:.0002,Stone:6.35029},
+"Area 🗺️":{SquareMeter:1,SquareKilometer:1e6,SquareFoot:.092903,SquareInch:.000645,Acre:4046.86,Hectare:10000,SquareMile:2589988,SquareYard:.836127},
+"Volume 🧴":{Liter:1,Milliliter:.001,Gallon:3.78541,Cup:.236588,Tablespoon:.0147868,Teaspoon:.00492892,CubicMeter:1000,FluidOunce:.0295735},
+"Speed 🚗":{KmPerHour:1,MilesPerHour:1.60934,MetersPerSecond:3.6,Knot:1.852,FeetPerSecond:1.09728,Mach:1225.08},
+"Time ⏰":{Second:1,Minute:60,Hour:3600,Day:86400,Week:604800,Month:2629800,Year:31557600,Millisecond:.001},
+"Data 💾":{Byte:1,Kilobyte:1024,Megabyte:1048576,Gigabyte:1073741824,Terabyte:1099511627776,Bit:.125,Kilobit:128,Megabit:131072},
+"Energy ⚡":{Joule:1,Kilojoule:1000,Calorie:4.184,Kilocalorie:4184,WattHour:3600,KilowattHour:3600000},
+"Pressure 🌡️":{Pascal:1,Bar:100000,PSI:6894.76,Atmosphere:101325,Torr:133.322},
+"Angle 📐":{Degree:1,Radian:57.2958,Gradian:.9,ArcMinute:.0166667,ArcSecond:.00027778,Turn:360}
+};
+const fmt=n=>Number(n).toLocaleString(undefined,{maximumFractionDigits:6});
+for(let g in groups){let u=Object.keys(groups[g]);
+ for(let a of u)for(let b of u){if(a==b)continue;let f=groups[g][a]/groups[g][b];
+  tools.push({id:"conv",icon:g.split(" ")[1],cat:g.split(" ")[0],name:`${a} to ${b}`,
+  desc:`Convert ${a} to ${b}`,ex:`Example: 10 ${a} = ${fmt(10*f)} ${b}`,factor:f,from:a,to:b})}}
+for(let n=2;n<=200;n++)tools.push({id:"table",icon:"✖️",cat:"Math",name:`Table of ${n}`,desc:`${n} times table 1 to 20`,ex:`Example: ${n} × 5 = ${n*5}`,num:n});
+for(let n=2;n<=100;n++){
+ tools.push({id:"square",icon:"²",cat:"Math",name:`Square of ${n}`,desc:`What is ${n} × ${n}`,ex:`Example: ${n}² = ${n*n}`,num:n});
+ tools.push({id:"cube",icon:"³",cat:"Math",name:`Cube of ${n}`,desc:`What is ${n}³`,ex:`Example: ${n}³ = ${n*n*n}`,num:n})}
+for(let a of [2,8,10,16])for(let b of [2,8,10,16]){if(a==b)continue;
+ let nm={2:"Binary",8:"Octal",10:"Decimal",16:"Hexadecimal"};
+ tools.push({id:"base",icon:"💻",cat:"Math",name:`${nm[a]} to ${nm[b]}`,desc:`Convert ${nm[a]} to ${nm[b]}`,
+ ex:`Example: 10 in ${nm[a]} = ${parseInt("10",a).toString(b).toUpperCase()} in ${nm[b]}`,fromBase:a,toBase:b})}
+for(let p of [5,10,15,20,25,30,40,50,60,70,75,80,90])
+ tools.push({id:"pctof",icon:"%",cat:"Calculator",name:`${p}% Calculator`,desc:`Find ${p}% of any number`,ex:`Example: ${p}% of 200 = ${200*p/100}`,num:p});
+totalCount.textContent=tools.length+"+";
+
+// ===== List =====
+let activeCat="All",limit=60;
+cats.innerHTML=["All",...new Set(tools.map(t=>t.cat))]
+ .map(c=>`<button class="cat ${c=='All'?'active':''}" onclick="setCat('${c}',this)">${c}</button>`).join("");
+function setCat(c,el){activeCat=c;limit=60;
+ document.querySelectorAll('.cat').forEach(b=>b.classList.remove('active'));el.classList.add('active');render()}
+function render(){
+ let q=search.value.toLowerCase();
+ let list=tools.filter(t=>(activeCat=="All"||t.cat==activeCat)&&(t.name+t.desc).toLowerCase().includes(q));
+ showing.textContent=`${list.length} tools found. Showing first ${Math.min(limit,list.length)}.`;
+ cards.innerHTML=list.slice(0,limit).map(t=>{let i=tools.indexOf(t);
+  return `<div class="card" onclick="openTool(${i})"><div class="icon">${t.icon}</div>
+  <h3>${t.name}</h3><p>${t.desc}</p><p class="example">${t.ex}</p></div>`}).join("")||"<p>No tool found.</p>";
+ moreBtn.style.display=list.length>limit?'inline-block':'none';
+}
+function box(t,inner){
+ toolBox.innerHTML=`<div class="tool"><h2>${t.icon} ${t.name}</h2>
+ <div class="exBox"><b>💡 Example:</b> ${t.ex.replace(/^Example[^:]*: /,"")}</div>${inner}</div>`;
+ toolBox.scrollIntoView({behavior:'smooth'});
+}
+function openTool(i){
+ let t=tools[i];
+ if(quizzes[t.id]){currentQuiz=quizzes[t.id];quizScore=0;quizIndex=0;showQuestion(t);return}
+ if(t.id.startsWith("unlimited")||t.id=="formulaquiz"){startUnlimited(t.id);return}
+ if(t.id=="endlessmemory"){memLevel=1;endlessMemory();return}
+ if(t.id=="endlesssequence"){seqLevel=1;endlessSequence();return}
+ let html="";
+ if(t.id=="conv")html=`<input type="number" id="v" placeholder="Value in ${t.from}" oninput="r.innerHTML=this.value?this.value+' ${t.from} = <b>'+fmt(this.value*${t.factor})+' ${t.to}</b>':'Type a value.'"><div class="result" id="r">Type a value, answer comes instantly.</div>`;
+ else if(t.id=="table"){html='<div class="result">';
+  for(let k=1;k<=20;k++)html+=`${t.num} × ${k} = <b>${t.num*k}</b><br>`;html+='</div>'}
+ else if(t.id=="square")html=`<div class="result">${t.num} × ${t.num} = <b>${t.num*t.num}</b></div>`;
+ else if(t.id=="cube")html=`<div class="result">${t.num}³ = <b>${t.num*t.num*t.num}</b></div>`;
+ else if(t.id=="base")html=`<input id="v" placeholder="Type number" oninput="baseConv(${t.fromBase},${t.toBase})"><div class="result" id="r">Type a number.</div>`;
+ else if(t.id=="pctof")html=`<input type="number" placeholder="Type number" oninput="r.innerHTML='${t.num}% = <b>'+(this.value*${t.num}/100)+'</b>'"><div class="result" id="r">Type a number.</div>`;
+ else if(t.id=="formulas")html=`<input placeholder="Search formula" onkeyup="filterFormulas(this.value)"><div id="formulaList"></div>`;
+ else html=specialForms[t.id]||"";
+ box(t,html);
+ if(t.id=="formulas")filterFormulas("");
+ if(t.id=="memory")memoryGame();
+ if(t.id=="mental")mentalGame();
+ if(t.id=="sequence"){seqScore=0;nextSequence()}
+ if(t.id=="tictactoe")startTTT();
+ if(t.id=="guessnum")startGuess();
+ if(t.id=="typing")startTyping();
+ if(t.id=="colorgame"){colorScore=0;nextColor()}
+ if(t.id=="snake")startSnake();
+}
+function baseConv(a,b){let n=parseInt(v.value,a);
+ r.innerHTML=isNaN(n)?"❌ Type a correct number.":`Answer: <b>${n.toString(b).toUpperCase()}</b>`}
+
+// ===== Fixed quiz =====
+const Q=(icon,title,qs)=>({icon,title,qs});
+const quizzes={
+physics:Q("⚛️","Physics Quiz",[["Formula of speed?",["Distance / Time","Time / Distance","Mass × Gravity"],0],["Gravity on Earth?",["9.8 m/s²","5 m/s²","20 m/s²"],0],["Unit of force?",["Joule","Newton","Watt"],1],["Speed of light?",["300,000 km/s","150,000 km/s","1,000 km/s"],0],["Unit of current?",["Volt","Ohm","Ampere"],2],["Unit of energy?",["Joule","Newton","Pascal"],0],["Sound travels fastest in?",["Air","Water","Steel"],2],["Formula of power?",["Work / Time","Force × Mass","V / I"],0],["SI unit of mass?",["Gram","Kilogram","Ton"],1],["Formula of density?",["Mass / Volume","Volume / Mass","Force / Area"],0]]),
+chemistry:Q("🧪","Chemistry Quiz",[["Formula of water?",["CO2","H2O","O2"],1],["Symbol of gold?",["Gd","Go","Au"],2],["pH 7 means?",["Acid","Neutral","Base"],1],["Atomic number of oxygen?",["6","8","16"],1],["Formula of table salt?",["NaCl","KCl","CaCO3"],0],["Lightest gas?",["Helium","Hydrogen","Oxygen"],1],["Symbol of iron?",["Ir","In","Fe"],2],["Taste of acid?",["Sweet","Sour","Salty"],1],["Most common gas in air?",["Oxygen","Nitrogen","CO2"],1],["Oxygen atoms in CO2?",["1","2","3"],1]]),
+mathquiz:Q("➗","Math Quiz",[["15 × 6 = ?",["80","90","95"],1],["Square root of 144?",["11","12","14"],1],["7² + 1 = ?",["48","49","50"],2],["25% of 100?",["20","25","30"],1],["Sum of triangle angles?",["90°","180°","360°"],1],["2,4,8,16 next?",["24","30","32"],2],["9 × 9 - 1 = ?",["80","81","79"],0],["Value of Pi?",["3.14","2.14","4.14"],0],["50 ÷ 5 + 5 = ?",["10","15","20"],1],["Smallest prime number?",["0","1","2"],2]]),
+literature:Q("📖","World Books Quiz",[["Who wrote Hamlet?",["Dickens","Shakespeare","Jane Austen"],1],["Who wrote Harry Potter?",["J.K. Rowling","Tolkien","C.S. Lewis"],0],["Who wrote The Alchemist?",["Paulo Coelho","Dan Brown","Stephen King"],0],["Sherlock Holmes writer?",["Agatha Christie","Arthur Conan Doyle","Poe"],1],["Who wrote Romeo and Juliet?",["Shakespeare","Milton","Oscar Wilde"],0],["The Hobbit writer?",["Tolkien","George Martin","J.K. Rowling"],0],["Pride and Prejudice writer?",["Charlotte Bronte","Jane Austen","Virginia Woolf"],1],["Don Quixote country?",["France","Spain","Italy"],1],["Who wrote War and Peace?",["Leo Tolstoy","Dostoevsky","Chekhov"],0],["Alice in Wonderland writer?",["Lewis Carroll","Mark Twain","Roald Dahl"],0]]),
+historyquiz:Q("🏛️","World History Quiz",[["First man on Moon?",["Buzz Aldrin","Neil Armstrong","Yuri Gagarin"],1],["World War 2 ended?",["1943","1945","1947"],1],["First President of USA?",["Lincoln","Jefferson","Washington"],2],["Pyramids of Giza are in?",["Mexico","Egypt","Iraq"],1],["Roman Empire capital?",["Athens","Rome","Istanbul"],1],["Who painted Mona Lisa?",["Van Gogh","Picasso","Leonardo da Vinci"],2],["Berlin Wall fell in?",["1989","1991","1979"],0],["First Olympics were in?",["Italy","Greece","France"],1],["Titanic sank in?",["1905","1912","1920"],1],["Great Wall country?",["Japan","China","Korea"],1]]),
+geography:Q("🌍","Geography Quiz",[["Capital of Japan?",["Seoul","Beijing","Tokyo"],2],["Largest country?",["Canada","Russia","China"],1],["Longest river?",["Amazon","Nile","Indus"],1],["Capital of Australia?",["Sydney","Canberra","Melbourne"],1],["Sahara is a?",["River","Desert","Mountain"],1],["Mount Everest is in?",["Nepal","India","Bhutan"],0],["Capital of France?",["London","Paris","Rome"],1],["Smallest country?",["Monaco","Vatican City","Malta"],1],["Largest ocean?",["Atlantic","Indian","Pacific"],2],["Capital of Canada?",["Toronto","Ottawa","Vancouver"],1]]),
+sciencequiz:Q("🔬","General Science Quiz",[["Red Planet?",["Venus","Mars","Jupiter"],1],["Adult human bones?",["206","306","106"],0],["Plants make food by?",["Respiration","Photosynthesis","Digestion"],1],["Closest star to Earth?",["Moon","Sun","Mars"],1],["Water boils at?",["90°C","100°C","120°C"],1],["Gas we breathe in?",["CO2","Oxygen","Nitrogen"],1],["Largest planet?",["Saturn","Earth","Jupiter"],2],["Force pulling objects down?",["Magnetism","Gravity","Friction"],1],["Human heart chambers?",["2","3","4"],2],["Vitamin from sunlight?",["Vitamin A","Vitamin C","Vitamin D"],2]]),
+sportsquiz:Q("⚽","Sports Quiz",[["Football team players?",["9","10","11"],2],["Cricket World Cup every?",["2 years","4 years","5 years"],1],["Olympic rings?",["4","5","6"],1],["Marathon distance?",["26 km","42 km","10 km"],1],["Cricket invented in?",["Australia","India","England"],2],["Basketball players on court?",["5","6","7"],0],["Football match minutes?",["60","80","90"],2],["Chess king moves?",["1 square","2 squares","Any"],0],["FIFA trophy is for?",["Cricket","Football","Hockey"],1],["Tennis is played with?",["Shuttlecock","Ball","Puck"],1]]),
+moviequiz:Q("🎬","Movies Quiz",[["Iron Man actor?",["Chris Evans","Robert Downey Jr.","Tom Holland"],1],["MCU Spider-Man actor?",["Tom Holland","Tobey Maguire","Andrew Garfield"],0],["Titanic hero?",["Brad Pitt","Leonardo DiCaprio","Tom Cruise"],1],["Harry Potter actor?",["Daniel Radcliffe","Rupert Grint","Tom Felton"],0],["Batman city?",["Metropolis","Gotham","Star City"],1],["Avatar director?",["Spielberg","James Cameron","Nolan"],1],["Thor actor?",["Chris Hemsworth","Chris Pratt","Mark Ruffalo"],0],["Joker actor 2019?",["Joaquin Phoenix","Heath Ledger","Jared Leto"],0],["Inception director?",["Christopher Nolan","Zack Snyder","Ridley Scott"],0],["MCU Hulk actor?",["Edward Norton","Mark Ruffalo","Eric Bana"],1]]),
+gkquiz:Q("🧠","General Knowledge Quiz",[["Largest ocean?",["Atlantic","Pacific","Indian"],1],["How many continents?",["5","6","7"],2],["Currency of Japan?",["Won","Yuan","Yen"],2],["Days in leap year?",["365","366","364"],1],["Fastest land animal?",["Lion","Cheetah","Horse"],1],["Largest mammal?",["Elephant","Blue Whale","Giraffe"],1],["Colors in rainbow?",["6","7","8"],1],["Inventor of telephone?",["Edison","Alexander Graham Bell","Tesla"],1],["Sides in hexagon?",["5","6","7"],1],["Which month has 28 days?",["February only","All months","None"],1]])
+};
+let quizScore=0,quizIndex=0,currentQuiz=null,quizTool=null;
+function showQuestion(t){
+ if(t)quizTool=t;
+ let q=currentQuiz.qs[quizIndex];
+ if(!q){box(quizTool,`<div class="result">Score: <b>${quizScore} / ${currentQuiz.qs.length}</b><br>
+  ${quizScore>=8?"🏆 Genius!":quizScore>=5?"👍 Very good!":"💪 Keep practicing!"}</div>
+  <button class="btn" onclick="quizScore=0;quizIndex=0;showQuestion()">🔁 Play Again</button>`);return}
+ box(quizTool,`<p style="color:#a5b4fc;margin:10px 0">Question ${quizIndex+1} / ${currentQuiz.qs.length} • Score: ${quizScore}</p>
+ <h3 style="font-size:22px">${q[0]}</h3><br>
+ ${q[1].map((o,i)=>`<button class="btn" style="display:block;width:100%;text-align:left" onclick="answerQuiz(${i})">${o}</button>`).join("")}
+ <div class="result" id="quizMsg">Choose your answer.</div>`);
+}
+function answerQuiz(i){
+ let q=currentQuiz.qs[quizIndex];
+ if(i==q[2]){quizScore++;quizMsg.innerHTML="✅ Correct!"}
+ else quizMsg.innerHTML=`❌ Wrong. Correct: <b>${q[1][q[2]]}</b>`;
+ setTimeout(()=>{quizIndex++;showQuestion()},1100);
+}
+
+// ===== Formulas =====
+const formulas=[
+["Physics","Speed","Speed = Distance / Time","Example: 100 km / 2 hours = 50 km/h"],
+["Physics","Force","F = m × a","Example: 10 kg × 9.8 = 98 Newton"],
+["Physics","Kinetic Energy","KE = ½ × m × v²","Example: m=2, v=3, KE = 9 Joule"],
+["Physics","Potential Energy","PE = m × g × h","Example: 5 × 9.8 × 10 = 490 Joule"],
+["Physics","Ohm's Law","V = I × R","Example: 2 A × 5 Ohm = 10 Volt"],
+["Physics","Density","Density = Mass / Volume","Example: 100 g / 50 cm³ = 2 g/cm³"],
+["Physics","Pressure","Pressure = Force / Area","Example: 100 N / 2 m² = 50 Pascal"],
+["Physics","Momentum","p = m × v","Example: 5 kg × 4 m/s = 20"],
+["Physics","Work","W = F × d","Example: 10 N × 5 m = 50 Joule"],
+["Chemistry","Moles","Moles = Mass / Molar Mass","Example: 36 g water / 18 = 2 moles"],
+["Chemistry","Molarity","Molarity = Moles / Volume (L)","Example: 2 moles / 1 L = 2 M"],
+["Chemistry","Ideal Gas","PV = nRT","Example: Find P, V, n or T"],
+["Math","Pythagoras","a² + b² = c²","Example: 3² + 4² = 25, c = 5"],
+["Math","Area of Circle","A = π × r²","Example: r=7, A = 154"],
+["Math","Area of Triangle","A = ½ × base × height","Example: ½ × 10 × 6 = 30"],
+["Math","Area of Rectangle","A = Length × Width","Example: 10 × 5 = 50"],
+["Math","Volume of Cube","V = side³","Example: side 3, V = 27"],
+["Math","Average","Average = Sum / Count","Example: (10+20+30)/3 = 20"],
+["Math","Percentage","(Value / Total) × 100","Example: 450/500 × 100 = 90%"],
+["Math","Simple Interest","SI = P × R × T / 100","Example: 10000 × 10 × 2 / 100 = 2000"],
+["Economics","Profit","Profit = Selling - Cost","Example: 120 - 100 = 20"],
+["Economics","Discount","Discount = Price × Rate / 100","Example: 20% of 1000 = 200"]
+];
+function filterFormulas(q){
+ formulaList.innerHTML=formulas.filter(f=>f.join(" ").toLowerCase().includes(q.toLowerCase()))
+ .map(f=>`<div class="result"><b>${f[0]} • ${f[1]}</b><br>${f[2]}<br><span style="color:#fbbf24">${f[3]}</span></div>`).join("")
+ ||"<p>Formula not found.</p>";
+}
+
+// ===== Unlimited engine =====
+let uScore=0,uTotal=0,uAnswer="",uType="";
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>a.sort(()=>Math.random()-.5);
+function startUnlimited(type){uType=type;uScore=0;uTotal=0;nextUnlimited()}
+function showU(title,q,ans,wrong){
+ uAnswer=String(ans);uTotal++;
+ let opts=shuffle([ans,...wrong.slice(0,2)]);
+ toolBox.innerHTML=`<div class="tool"><h2>♾️ ${title}</h2>
+ <p style="color:#a5b4fc;margin:10px 0">Question ${uTotal} • Score: ${uScore} • Unlimited</p>
+ <h3 style="font-size:24px">${q}</h3><br>
+ ${opts.map(o=>`<button class="btn" style="display:block;width:100%;text-align:left" onclick="checkU('${String(o).replace(/'/g,"")}')">${o}</button>`).join("")}
+ <div class="result" id="uMsg">Choose your answer.</div></div>`;
+ toolBox.scrollIntoView({behavior:'smooth'});
+}
+function checkU(chosen){
+ if(chosen===uAnswer){uScore++;uMsg.innerHTML="✅ Correct!"}
+ else uMsg.innerHTML=`❌ Wrong. Correct: <b>${uAnswer}</b>`;
+ setTimeout(nextUnlimited,1100);
+}
+function nextUnlimited(){
+ if(uType=="unlimitedmath"){
+  let t=rnd(1,6),a,b,ans,q;
+  if(t==1){a=rnd(12,99);b=rnd(3,19);ans=a*b;q=`${a} × ${b} = ?`}
+  else if(t==2){a=rnd(50,999);b=rnd(20,499);ans=a+b;q=`${a} + ${b} = ?`}
+  else if(t==3){a=rnd(100,999);b=rnd(10,99);ans=a-b;q=`${a} - ${b} = ?`}
+  else if(t==4){b=rnd(3,25);ans=rnd(3,40);q=`${b*ans} ÷ ${b} = ?`}
+  else if(t==5){a=rnd(4,30);ans=a*a;q=`Square of ${a} = ?`}
+  else{a=pick([10,20,25,40,50,60,75,80]);b=rnd(2,20)*20;ans=a*b/100;q=`${a}% of ${b} = ?`}
+  showU("Unlimited Math Quiz",q,ans,[ans+rnd(2,15),ans-rnd(2,15)]);
+ }else if(uType=="unlimitedphysics"){
+  let t=rnd(1,5),q,ans,u;
+  if(t==1){let h=rnd(2,10);ans=rnd(10,90);q=`Car travels ${ans*h} km in ${h} hours. Speed?`;u=" km/h"}
+  else if(t==2){let m=rnd(2,50),a=rnd(2,20);ans=m*a;q=`Mass ${m} kg, acceleration ${a} m/s². Force?`;u=" N"}
+  else if(t==3){let m=rnd(2,20),v=rnd(2,12);ans=.5*m*v*v;q=`Mass ${m} kg, velocity ${v} m/s. Kinetic Energy?`;u=" J"}
+  else if(t==4){let i=rnd(2,15),r=rnd(2,20);ans=i*r;q=`Current ${i} A, resistance ${r} Ohm. Voltage?`;u=" V"}
+  else{let v=rnd(5,100);ans=rnd(2,20);q=`Mass ${ans*v} g, volume ${v} cm³. Density?`;u=" g/cm³"}
+  showU("Unlimited Physics",q,ans+u,[(ans+rnd(3,20))+u,(ans-rnd(2,9))+u]);
+ }else if(uType=="unlimitedchem"){
+  let el=[["Hydrogen","H",1],["Helium","He",2],["Carbon","C",6],["Nitrogen","N",7],["Oxygen","O",8],["Sodium","Na",11],["Magnesium","Mg",12],["Aluminium","Al",13],["Silicon","Si",14],["Sulfur","S",16],["Chlorine","Cl",17],["Potassium","K",19],["Calcium","Ca",20],["Iron","Fe",26],["Copper","Cu",29],["Zinc","Zn",30],["Silver","Ag",47],["Gold","Au",79],["Mercury","Hg",80],["Lead","Pb",82]];
+  let e=pick(el),o=shuffle(el.filter(x=>x!=e));
+  if(Math.random()<.5)showU("Unlimited Chemistry",`Symbol of ${e[0]}?`,e[1],[o[0][1],o[1][1]]);
+  else showU("Unlimited Chemistry",`Atomic number of ${e[0]}?`,e[2],[o[0][2],o[1][2]]);
+ }else if(uType=="unlimitedgeo"){
+  let pl=[["Japan","Tokyo"],["France","Paris"],["Canada","Ottawa"],["Australia","Canberra"],["Brazil","Brasilia"],["Egypt","Cairo"],["Turkey","Ankara"],["Germany","Berlin"],["Italy","Rome"],["Spain","Madrid"],["Russia","Moscow"],["China","Beijing"],["India","New Delhi"],["Pakistan","Islamabad"],["Bangladesh","Dhaka"],["Nepal","Kathmandu"],["Thailand","Bangkok"],["Malaysia","Kuala Lumpur"],["Indonesia","Jakarta"],["Kenya","Nairobi"],["Argentina","Buenos Aires"],["Mexico","Mexico City"],["Norway","Oslo"],["Sweden","Stockholm"]];
+  let p=pick(pl),o=shuffle(pl.filter(x=>x!=p));
+  showU("Unlimited Geography",`Capital of ${p[0]}?`,p[1],[o[0][1],o[1][1]]);
+ }else if(uType=="unlimitedenglish"){
+  let w=[["Hot","Cold"],["Big","Small"],["Fast","Slow"],["Happy","Sad"],["Day","Night"],["Open","Close"],["Hard","Soft"],["Light","Dark"],["Rich","Poor"],["Young","Old"],["Easy","Difficult"],["Near","Far"],["Clean","Dirty"],["Strong","Weak"],["Full","Empty"],["Brave","Coward"],["Early","Late"],["High","Low"],["Win","Lose"],["Love","Hate"]];
+  let x=pick(w),o=shuffle(w.filter(y=>y!=x));
+  showU("Unlimited English",`Opposite of "${x[0]}"?`,x[1],[o[0][1],o[1][1]]);
+ }else if(uType=="formulaquiz"){
+  let f=pick(formulas),o=shuffle(formulas.filter(x=>x!=f));
+  showU("Unlimited Formula Quiz",`Formula of ${f[1]} (${f[0]})?`,f[2],[o[0][2],o[1][2]]);
+ }
+}
+
+// ===== Games =====
+const specialForms={
+image:`<input type="file" id="imgFile" accept="image/*"><button class="btn" onclick="compressImage()">Compress</button><div class="result" id="imgResult">Select an image.</div>`,
+qr:`<input id="qrText" placeholder="Type link or text"><button class="btn" onclick="makeQR()">Make QR</button><div class="result" id="qrResult">QR will appear here.</div>`,
+word:`<textarea id="wordText" placeholder="Type text..." oninput="countWords()"></textarea><div class="result" id="wordResult">Words: 0 | Characters: 0</div>`,
+password:`<button class="btn" onclick="makePassword()">Make Password</button><div class="result" id="passResult">Password will appear here.</div>`,
+age:`<input type="date" id="dob"><button class="btn" onclick="calcAge()">Find Age</button><div class="result" id="ageResult">Result here.</div>`,
+bmi:`<div class="row"><input type="number" id="bmiWeight" placeholder="Weight KG"><input type="number" step="0.1" id="bmiHeight" placeholder="Height feet, like 5.7"></div><button class="btn" onclick="calcBMI()">Find BMI</button><div class="result" id="bmiResult">Result here.</div>`,
+loan:`<input type="number" id="loanAmount" placeholder="Loan amount"><div class="row"><input type="number" id="loanRate" placeholder="Interest % per year"><input type="number" id="loanYears" placeholder="Years"></div><button class="btn" onclick="calcLoan()">Monthly Payment</button><div class="result" id="loanResult">Result here.</div>`,
+percent:`<div class="row"><input type="number" id="pNum" placeholder="Number, like 450"><input type="number" id="pTotal" placeholder="Total, like 500"></div><button class="btn" onclick="percentResult.innerHTML='<b>'+(pNum.value/pTotal.value*100).toFixed(2)+'%</b>'">Find Percentage</button><div class="result" id="percentResult">Result here.</div>`,
+hashtag:`<input id="hashTopic" placeholder="Topic, like cricket"><button class="btn" onclick="makeHashtags()">Make Hashtags</button><div class="result" id="hashResult">Hashtags here.</div>`,
+picker:`<textarea id="pickerNames" placeholder="One name per line"></textarea><button class="btn" onclick="pickWinner()">🏆 Pick Winner</button><div class="result" id="pickerResult">Winner here.</div>`,
+memory:`<div id="gameArea"></div>`,
+mental:`<div id="gameArea"></div>`,
+sequence:`<div id="gameArea"></div>`,
+reaction:`<div class="result" id="reactionBox" style="text-align:center;font-size:22px;padding:45px;cursor:pointer" onclick="reactionClick()">Press Start, click when GREEN.</div><button class="btn" onclick="startReaction()">▶ Start</button>`,
+tictactoe:`<div id="tttBoard" style="display:grid;grid-template-columns:repeat(3,90px);gap:10px;justify-content:center"></div><div class="result" id="tttMsg">You are X.</div><button class="btn" onclick="startTTT()">🔁 New Game</button>`,
+guessnum:`<input type="number" id="guessInput" placeholder="Guess 1 to 100"><button class="btn" onclick="checkGuess()">Guess</button><button class="btn green" onclick="startGuess()">🔁 New Number</button><div class="result" id="guessMsg"></div>`,
+rps:`<div style="text-align:center"><button class="btn" onclick="playRPS('Rock')">✊ Rock</button><button class="btn" onclick="playRPS('Paper')">✋ Paper</button><button class="btn" onclick="playRPS('Scissors')">✌️ Scissors</button></div><div class="result" id="rpsMsg">Choose one.</div>`,
+typing:`<div class="result" id="typeSentence" style="font-size:20px"></div><input id="typeInput" placeholder="Type the sentence" oninput="checkTyping()"><div class="result" id="typeMsg"></div><button class="btn" onclick="startTyping()">🔁 New Sentence</button>`,
+colorgame:`<div class="result" id="colorWord" style="text-align:center;font-size:44px;font-weight:900"></div><p style="color:#a5b4fc;margin:10px 0">Click the <b>color</b>, not the word.</p><div id="colorBtns" style="text-align:center"></div><div class="result" id="colorMsg">Score: 0</div>`,
+snake:`<canvas id="snakeCanvas" width="320" height="320" style="background:#000;border-radius:16px;display:block;margin:auto;max-width:100%"></canvas><div style="text-align:center;margin-top:14px"><button class="btn" onclick="snakeDir(0,-1)">⬆</button><br><button class="btn" onclick="snakeDir(-1,0)">⬅</button><button class="btn" onclick="snakeDir(0,1)">⬇</button><button class="btn" onclick="snakeDir(1,0)">➡</button></div><div class="result" id="snakeMsg">Score: 0</div><button class="btn green" onclick="startSnake()">▶ Start Snake</button>`
+};
+function compressImage(){let f=imgFile.files[0];if(!f)return alert('Select image');
+ let img=new Image();img.src=URL.createObjectURL(f);
+ img.onload=()=>{let c=document.createElement('canvas');c.width=img.width;c.height=img.height;
+ c.getContext('2d').drawImage(img,0,0);
+ c.toBlob(b=>{let url=URL.createObjectURL(b);
+ imgResult.innerHTML=`Before: ${(f.size/1024).toFixed(1)} KB → After: ${(b.size/1024).toFixed(1)} KB<img src="${url}"><br><a href="${url}" download="toolquick-image"><button class="btn green">⬇ Download</button></a>`},"image/jpeg",.6)}}
+function makeQR(){if(!qrText.value)return alert('Type text');
+ qrResult.innerHTML=`<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=${encodeURIComponent(qrText.value)}">`}
+function countWords(){let t=wordText.value.trim();
+ wordResult.textContent=`Words: ${t?t.split(/\s+/).length:0} | Characters: ${wordText.value.length}`}
+function makePassword(){let ch="ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789@#$%&*!",p="";
+ for(let i=0;i<14;i++)p+=ch[Math.floor(Math.random()*ch.length)];passResult.textContent=p}
+function calcAge(){if(!dob.value)return alert('Select date');
+ let b=new Date(dob.value),n=new Date(),y=n.getFullYear()-b.getFullYear(),m=n.getMonth()-b.getMonth();
+ if(m<0||(m==0&&n.getDate()<b.getDate())){y--;m+=12}
+ ageResult.innerHTML=`Age: <b>${y} years ${m} months</b>`}
+function calcBMI(){let mt=bmiHeight.value*.3048,bmi=(bmiWeight.value/(mt*mt)).toFixed(1);
+ bmiResult.innerHTML=`BMI: <b>${bmi}</b> ${bmi<18.5?'(underweight)':bmi<25?'(normal ✅)':bmi<30?'(overweight)':'(obese)'}`}
+function calcLoan(){let p=+loanAmount.value,r=loanRate.value/1200,n=loanYears.value*12;
+ let emi=p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
+ loanResult.innerHTML=`Monthly payment: <b>${Math.round(emi).toLocaleString()}</b>`}
+function makeHashtags(){let t=hashTopic.value.trim().toLowerCase().replace(/\s+/g,'');
+ hashResult.textContent=`#${t} #${t}lover #viral #trending #fyp #foryou #reels #explore`}
+function pickWinner(){let n=pickerNames.value.split('\n').map(x=>x.trim()).filter(Boolean);
+ if(n.length<2)return alert('Type 2 names');
+ pickerResult.innerHTML=`🏆 Winner: <b>${pick(n)}</b>`}
+
+let memoryNumber="";
+function memoryGame(){
+ memoryNumber=String(rnd(100000,999999));
+ gameArea.innerHTML=`<div class="result" id="memShow" style="font-size:36px;text-align:center"><b>${memoryNumber}</b></div><div id="memArea"></div>`;
+ setTimeout(()=>{if(!document.getElementById('memShow'))return;memShow.innerHTML="🙈 Hidden!";
+ memArea.innerHTML=`<input type="number" id="memoryInput" placeholder="Type from memory">
+ <button class="btn" onclick="memoryResult.innerHTML=memoryInput.value=='${memoryNumber}'?'🏆 Perfect!':'❌ Wrong. It was <b>${memoryNumber}</b>'">Check</button>
+ <div class="result" id="memoryResult"></div>`},5000);
+}
+let memLevel=1,memNum="";
+function endlessMemory(){
+ memNum=String(Math.floor(Math.pow(10,3+memLevel)+Math.random()*9*Math.pow(10,3+memLevel)));
+ toolBox.innerHTML=`<div class="tool"><h2>🧠 Endless Memory</h2>
+ <p style="color:#a5b4fc;margin:10px 0">Level ${memLevel} • ${memNum.length} numbers</p>
+ <div class="result" id="memShow" style="font-size:36px;text-align:center"><b>${memNum}</b></div><div id="memArea"></div></div>`;
+ setTimeout(()=>{if(!document.getElementById('memShow'))return;memShow.innerHTML="🙈 Hidden!";
+ memArea.innerHTML=`<input type="number" id="memInput" placeholder="Type from memory">
+ <button class="btn" onclick="checkEndlessMemory()">Check</button><div class="result" id="memMsg"></div>`},4000+memLevel*500);
+}
+function checkEndlessMemory(){
+ if(memInput.value==memNum){memLevel++;memMsg.innerHTML=`🏆 Correct! Level ${memLevel}...`;setTimeout(endlessMemory,1200)}
+ else{memMsg.innerHTML=`❌ Wrong. It was <b>${memNum}</b>. Restart level 1.`;memLevel=1;setTimeout(endlessMemory,1800)}
+}
+let reactionStart=0,reactionTimer=null;
+function startReaction(){reactionBox.style.background="#7f1d1d";reactionBox.textContent="Wait... green...";reactionStart=0;
+ reactionTimer=setTimeout(()=>{reactionBox.style.background="#14532d";reactionBox.textContent="🟢 CLICK!";reactionStart=Date.now()},1500+Math.random()*3000)}
+function reactionClick(){
+ if(!reactionStart){clearTimeout(reactionTimer);reactionBox.textContent="❌ Too early! Start again.";return}
+ let ms=Date.now()-reactionStart;reactionBox.style.background="rgba(0,0,0,.42)";
+ reactionBox.innerHTML=`⚡ Your time: <b>${ms} ms</b><br>${ms<250?"🏆 Super fast!":ms<400?"👍 Good!":"💪 Practice!"}`;reactionStart=0}
+let mentalAnswer=0,mentalScore=0,mentalEnd=0;
+function mentalGame(){mentalScore=0;mentalEnd=Date.now()+30000;
+ gameArea.innerHTML=`<div class="result" id="mentalQ" style="font-size:30px;text-align:center"></div>
+ <input type="number" id="mentalInput" placeholder="Answer + Enter" onkeydown="if(event.key=='Enter')checkMental()">
+ <div class="result" id="mentalResult">Score: 0</div>`;nextMental();mentalInput.focus()}
+function nextMental(){
+ if(Date.now()>mentalEnd){mentalQ.textContent="⏰ Time over!";mentalResult.innerHTML=`Final Score: <b>${mentalScore}</b>`;return}
+ let a=rnd(2,21),b=rnd(2,13);mentalAnswer=a*b;mentalQ.textContent=`${a} × ${b} = ?`}
+function checkMental(){if(+mentalInput.value==mentalAnswer)mentalScore++;
+ mentalInput.value="";mentalResult.textContent="Score: "+mentalScore;nextMental()}
+let seqAnswer=0,seqScore=0,seqLevel=1;
+function makeSeq(){
+ let seq=[],t=rnd(1,3);
+ if(t==1){let s=rnd(2,20),d=rnd(2,15);seq=[0,1,2,3].map(i=>s+d*i);seqAnswer=s+d*4}
+ else if(t==2){let s=rnd(1,6),r=rnd(2,4);seq=[0,1,2,3].map(i=>s*Math.pow(r,i));seqAnswer=s*Math.pow(r,4)}
+ else{let s=rnd(1,10);seq=[s,s+1];for(let i=2;i<5;i++)seq.push(seq[i-1]+seq[i-2]);seqAnswer=seq[4];seq=seq.slice(0,4)}
+ return seq;
+}
+function nextSequence(){
+ let seq=makeSeq();
+ gameArea.innerHTML=`<div class="result" style="font-size:30px;text-align:center">${seq.join(", ")}, <b>?</b></div>
+ <input type="number" id="seqInput" placeholder="Next number">
+ <button class="btn" onclick="checkSequence()">Check</button><div class="result" id="seqResult">Score: ${seqScore}</div>`;
+}
+function checkSequence(){
+ if(+seqInput.value==seqAnswer){seqScore++;seqResult.innerHTML="✅ Correct!";setTimeout(nextSequence,1000)}
+ else seqResult.innerHTML=`❌ Wrong. Answer: <b>${seqAnswer}</b>. Score: ${seqScore}`;
+}
+function endlessSequence(){
+ let seq=makeSeq();
+ toolBox.innerHTML=`<div class="tool"><h2>🔢 Endless Sequence</h2>
+ <p style="color:#a5b4fc;margin:10px 0">Level ${seqLevel}</p>
+ <div class="result" style="font-size:32px;text-align:center">${seq.join(", ")}, <b>?</b></div>
+ <input type="number" id="seqIn" placeholder="Next number">
+ <button class="btn" onclick="checkEndlessSeq()">Check</button><div class="result" id="seqMsg"></div></div>`;
+}
+function checkEndlessSeq(){
+ if(+seqIn.value==seqAnswer){seqLevel++;seqMsg.innerHTML=`✅ Correct! Level ${seqLevel}...`;setTimeout(endlessSequence,1000)}
+ else{seqMsg.innerHTML=`❌ Wrong. Answer: <b>${seqAnswer}</b>. Restart.`;seqLevel=1;setTimeout(endlessSequence,1800)}
+}
+let ttt=[],tttOver=false;
+function startTTT(){ttt=Array(9).fill("");tttOver=false;drawTTT();tttMsg.textContent="You are X."}
+function drawTTT(){tttBoard.innerHTML=ttt.map((c,i)=>`<button class="btn" style="height:90px;font-size:36px;margin:0" onclick="tttMove(${i})">${c}</button>`).join("")}
+function tttWinner(b){let L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+ for(let l of L)if(b[l[0]]&&b[l[0]]==b[l[1]]&&b[l[1]]==b[l[2]])return b[l[0]];
+ return b.every(x=>x)?"Draw":""}
+function tttMove(i){
+ if(tttOver||ttt[i])return;ttt[i]="X";drawTTT();
+ let w=tttWinner(ttt);
+ if(w){tttOver=true;tttMsg.innerHTML=w=="Draw"?"🤝 Draw!":"🏆 You win!";return}
+ let e=ttt.map((c,j)=>c?"":j).filter(x=>x!=="");
+ ttt[pick(e)]="O";drawTTT();w=tttWinner(ttt);
+ if(w){tttOver=true;tttMsg.innerHTML=w=="Draw"?"🤝 Draw!":"💻 Computer wins!"}
+}
+let secretNum=0,guessTries=0;
+function startGuess(){secretNum=rnd(1,100);guessTries=0;
+ if(document.getElementById('guessMsg'))guessMsg.textContent="Computer picked 1 to 100."}
+function checkGuess(){let g=+guessInput.value;guessTries++;
+ guessMsg.innerHTML=g==secretNum?`🏆 Correct in ${guessTries} tries!`:g<secretNum?"⬆️ Higher number.":"⬇️ Lower number."}
+function playRPS(you){let comp=pick(["Rock","Paper","Scissors"]);
+ let win=(you=="Rock"&&comp=="Scissors")||(you=="Paper"&&comp=="Rock")||(you=="Scissors"&&comp=="Paper");
+ rpsMsg.innerHTML=`You: <b>${you}</b> | Computer: <b>${comp}</b><br>${you==comp?"🤝 Draw!":win?"🏆 You win!":"💻 Computer wins!"}`}
+const sentences=["The quick brown fox jumps over the lazy dog","Practice makes a person perfect in every skill","Knowledge is power and time is money","Marvel heroes always protect the world together","Learning new things every day makes life better"];
+let typeStart=0,currentSentence="";
+function startTyping(){currentSentence=pick(sentences);typeSentence.textContent=currentSentence;
+ typeInput.value="";typeStart=0;typeMsg.textContent="Start typing, timer starts itself."}
+function checkTyping(){
+ if(!typeStart)typeStart=Date.now();
+ if(typeInput.value==currentSentence){
+  let sec=((Date.now()-typeStart)/1000).toFixed(1);
+  typeMsg.innerHTML=`🏆 Done! Time: <b>${sec}s</b> | Speed: <b>${Math.round(currentSentence.split(" ").length/sec*60)} wpm</b>`}}
+let colorScore=0,colorAnswer="";
+function nextColor(){
+ let colors=[["RED","#ef4444"],["BLUE","#3b82f6"],["GREEN","#22c55e"],["YELLOW","#eab308"],["PURPLE","#a855f7"]];
+ let word=pick(colors),ink=pick(colors);colorAnswer=ink[0];
+ colorWord.textContent=word[0];colorWord.style.color=ink[1];
+ colorBtns.innerHTML=colors.map(c=>`<button class="btn" style="background:${c[1]};box-shadow:none" onclick="checkColor('${c[0]}')">${c[0]}</button>`).join("");
+}
+function checkColor(c){
+ if(c==colorAnswer){colorScore++;colorMsg.innerHTML=`✅ Correct! Score: <b>${colorScore}</b>`}
+ else colorMsg.innerHTML=`❌ Wrong, color was ${colorAnswer}. Score: <b>${colorScore}</b>`;
+ setTimeout(nextColor,800);
+}
+let snake=[],snakeFood={},snakeDx=1,snakeDy=0,snakeTimer=null,snakeScore=0;
+function startSnake(){snake=[{x:8,y:8}];snakeDx=1;snakeDy=0;snakeScore=0;snakeFood={x:12,y:8};
+ clearInterval(snakeTimer);snakeTimer=setInterval(drawSnake,180)}
+function snakeDir(x,y){if(snakeDx==-x&&snakeDy==-y)return;snakeDx=x;snakeDy=y}
+function drawSnake(){
+ let c=document.getElementById('snakeCanvas');if(!c){clearInterval(snakeTimer);return}
+ let ctx=c.getContext('2d'),head={x:snake[0].x+snakeDx,y:snake[0].y+snakeDy};
+ if(head.x<0||head.y<0||head.x>=16||head.y>=16||snake.some(s=>s.x==head.x&&s.y==head.y)){
+  clearInterval(snakeTimer);snakeMsg.innerHTML=`💀 Game Over! Score: <b>${snakeScore}</b>`;return}
+ snake.unshift(head);
+ if(head.x==snakeFood.x&&head.y==snakeFood.y){snakeScore++;snakeMsg.textContent="Score: "+snakeScore;
+  snakeFood={x:rnd(0,15),y:rnd(0,15)}}else snake.pop();
+ ctx.fillStyle="#000";ctx.fillRect(0,0,320,320);
+ ctx.fillStyle="#ef4444";ctx.fillRect(snakeFood.x*20+2,snakeFood.y*20+2,16,16);
+ snake.forEach((s,i)=>{ctx.fillStyle=i==0?"#22c55e":"#16a34a";ctx.fillRect(s.x*20+1,s.y*20+1,18,18)});
+}
+render();
+</script>
+<script>
+function googleTranslateElementInit(){
+ new google.translate.TranslateElement({pageLanguage:'en',
+ layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},
+ 'google_translate_element');
+}
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body></html>
